@@ -122,6 +122,12 @@ complete blockwise curves should accompany individual p-values.
 - `two_view_correspondence.py`: cross-view patch-localization analysis.
 - `code_smoothness_same_vs_across.py`, `code_smoothness_batch_random.py`, and
   `code_contrastive_direct_eval.py`: direct spatial-code controls.
+  The formal relative-local-similarity evaluation uses all horizontal and
+  vertical adjacent patch edges (480 undirected pairs on a 16 x 16 grid) and a
+  strict cross-image random control. For each anchor, donors are sampled from
+  the other seven images in an eight-image batch, with ten random patches per
+  anchor averaged for the null estimate. Same-image donors are disabled by
+  default; `--allow_same_image_null` is retained only for historical controls.
 
 ### `mechanistic_analysis/`
 
